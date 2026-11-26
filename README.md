@@ -1,6 +1,6 @@
 # Nexor
 
-I build tools for developers and software for small businesses. Two of my projects tackle very different questions: how do you check what an AI coding agent changed, and how do you take a store from a product catalog to a customer's order?
+I build web apps and developer tools with TypeScript and Python. I’m interested in how AI can make everyday work easier, especially when it turns a repetitive task into a useful application.
 
 ## Selected work
 
@@ -14,4 +14,4 @@ A storefront for the Ukrainian market with a catalog, checkout, order management
 
 ## What interests me
 
-I work with TypeScript, JavaScript, and Python. I'm especially interested in testable automation, secure defaults, and the details that make an application straightforward to run after the first deployment.
+I enjoy taking a practical problem from an early prototype to an application someone can use. My current interests include applied AI, workflow automation, and building web apps that are straightforward to run and maintain.
